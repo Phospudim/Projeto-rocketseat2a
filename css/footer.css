@@ -1,0 +1,80 @@
+.contatos{
+display: grid;
+    place-items: center;
+    background-image: url(../assets/Background_Contacts.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 120px 120px 200px 120px;
+}
+
+.header-contact{
+    text-align: center;
+}
+
+.header-contact p:nth-last-of-type(3){
+    color: var(--purple);
+
+}
+
+.header-contact p:nth-last-of-type(2){
+    padding: 8px 0px 8px 0px;
+    color: var(--gray-200);
+    font-style: var(--title-lg);
+    font-size: var(--title-md);
+    font-weight: bold;
+    line-height: var(--title-mdx);
+}
+
+.header-contact p:nth-last-of-type(1){
+    color: var(--gray-300);
+    padding-bottom: 48px ;
+    font-style: var(--font-Maven-Pro);
+    font-size: var(--text-md-Maven-pro-size);
+    font-weight: normal;
+    line-height: var(--text-md-Maven-pro-line-Height);
+}
+
+.caixa-section-links{
+    display: grid;
+    grid-template-rows: repeat(4, auto);
+    align-items: center;
+    width: 400px;
+    gap: 16px;
+}
+
+.section-links{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;  
+    height: 68px;
+}
+
+.section-links p{
+    display: flex;
+    width: 95%;
+    max-width: 400px;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    gap: 8px;
+}
+
+button{
+    color: var(--gray-200);
+    font-style: var(--font-Maven-Pro);
+    line-height: var(--text-md-Maven-pro-size);
+    font-weight: var(--text-md-Maven-pro-line-Height);
+    border-radius: 8px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    place-items: center;
+    background-color: var(--gray-400);
+    padding: 20px;
+    border-color: none;
+    border: none ;
+    height: 68px;
+}
+button:hover{
+    
+}

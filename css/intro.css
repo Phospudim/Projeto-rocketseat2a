@@ -1,0 +1,84 @@
+
+header {
+    display: grid;
+    place-items: center;
+    background: url(../assets/Background_Intro.png) no-repeat center;
+    background-size: cover;
+    
+
+}
+.avatar{
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(1, 95px);
+    grid-template-rows: repeat(1, 85px);
+    place-items: start end ;
+    
+}
+.avatar-img {
+  padding: 3px;
+  align-items: center;
+  width: 112px;
+  height: 112px;
+  border: 3px #E3646E solid;
+  border-radius: 50%;
+  
+}
+.nome{
+  color:var(--red)
+}
+header p{
+  font-family: var(--font-Inconsolata);
+  color: var(--gray-200);
+}
+.hello-world{
+  padding-top: 48px;  
+  padding-bottom: 8px;
+}
+header h1 {
+  font-family: var(--title-lg);
+  font-size: var(--title-size);  
+  line-height: var(--title-line-height);
+  font-weight: var(--title-line-weight);
+  color: var(--gray-100);
+  padding-bottom: 8px;
+}
+.text-mid{
+  display: flex;
+  text-align: center;
+  color: var(--gray-300);
+  font-family: var(--font-Maven-Pro);
+  font-size: var(--text-md-Maven-pro-size);
+  font-weight: var(text-md-Maven-pro-line-Height);
+  line-height: var(text-md-Maven-pro-line-Weight);
+  padding-bottom: 80px;
+}
+.tag{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  
+}
+.icons-profile{
+  color: var(--gray-300);
+  font-family: var(--font-Maven-Pro);
+  font-size: var(--text-md-Maven-pro-size);
+  font-weight: normal;
+  line-height: 140%;
+  gap: 8px;
+  padding: 8px 16px 8px 16px;
+  justify-content: center;
+  text-align: center;
+  display: flex;
+  align-content: center;
+  align-items: center;
+  background-color: var(--gray-400);
+  border-radius: 999px;
+  
+}
+
+.seta{
+  padding-top: 94px;
+
+}

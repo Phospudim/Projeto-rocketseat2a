@@ -1,0 +1,78 @@
+.Meu-Trabalho {
+   background-color: var(--gray-500);
+    display: grid;
+    grid-template-columns: repeat(1, auto);
+    grid-template-rows: repeat(2, auto);
+    place-items: center;
+    padding: 72px 120px 144px 120px;
+}
+
+.intro-card {
+
+    text-align: center;
+     padding-bottom: 56px;
+}
+.intro-card span{
+    color: var(--red);
+    font-family: var(--font-Inconsolata);
+    font-size: var(--sub-Inconsolata-size);
+    line-height: var(--sub-Inconsolata-line-height);
+    font-weight: var(--sub-Inconsolata-line-weight);
+    padding-bottom: 8px;
+
+}
+.intro-card h3 {
+    color: var(--gray-100);
+    font-family: var(--title-lg);
+    font-size: var(--title-md);
+    font-weight: var(--sub-Inconsolata-line-weight);
+
+}
+.Projetos-card{
+    width: 1040px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr );
+    grid-template-rows: repeat(2, 1fr);
+    gap: 24px;
+    place-items: center;
+    
+}
+.card {
+    gap: 20px;
+    border-radius: 18px;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr );
+    grid-template-rows: repeat(1, 1fr);
+    place-items: center center;
+    padding: 12px;
+    background-color: var(--gray-400);
+}
+.card img{
+    
+    border-radius: 18px;
+    height: 158px;
+    width: 306px;
+}
+
+.card h1 {
+
+    font-family: var(--title-lg);
+    font-size: var(--title-sm);
+    line-height: var(--title-smd);
+    font-weight: var(--title-smf);
+    justify-self: start;
+    text-align: left;
+    color: var(--gray-100);
+}
+.card p {
+    justify-self: start;
+    text-align: left;
+    color: var(--gray-300);
+    font-family: var(--font-Maven-Pro);
+    font-size: var(--text-sm-Maven-pro-size);
+    line-height: var(--text-sm-Maven-pro-line-Height);
+    font-weight: var(--text-sm-Maven-pro-line-Weight);
+    padding-bottom: 8px;
+    text-align: left;
+    
+}
